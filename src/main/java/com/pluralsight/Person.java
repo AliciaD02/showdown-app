@@ -29,6 +29,10 @@ public void takeDamage(int amount) {
         if(this.health <0) health = 0;
 
 }
+// added a fight method (just fighting) modified it to become stronger and cool
+   public void fight(Person opponent) {
+       System.out.println(this.getName() + " prepares to fight " + opponent.getName());
+   }
 
 
 

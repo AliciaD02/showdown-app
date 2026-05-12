@@ -3,9 +3,9 @@ package com.pluralsight;
 public class ShowDownApp {
     public static void main(String[] args) {
 
-        Person somePerson = new Person("eric", 100, 100);
-        SuperHero someSuperHero = new SuperHero("Super Eric", 150, 200);
-        superVillain someVillain = new superVillain("Evil Lovi", 500,  1000 );
+        Person somePerson = new Person("eric", 500, 100);
+        SuperHero someSuperHero = new SuperHero("Super Eric", 150, 50);
+        superVillain someVillain = new superVillain("Evil Lovi", 500,  65 );
 
 
 
@@ -26,12 +26,23 @@ public class ShowDownApp {
             System.out.println(somePerson.getName() + " is dead");
         }
 
-          // if statement if superhero lives or has perished lol
+          // if statement of  superhero lives or has perished lol
         if(someSuperHero.isAlive()){
             System.out.println(someSuperHero.getName() + " lives");
         }else{
             System.out.println(someSuperHero.getName() + " has perished");
         }
+     // fights made
+        someSuperHero.fight(someVillain);
+        someVillain.fight(somePerson);
+        someVillain.fight(someSuperHero);
 
+
+        System.out.println(somePerson.getStatus());
+        System.out.println(someSuperHero.getStatus());
+        System.out.println(someVillain.getStatus());
     }
+
+
+
 }
