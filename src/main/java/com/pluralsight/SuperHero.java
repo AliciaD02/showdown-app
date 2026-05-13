@@ -27,7 +27,7 @@ public class SuperHero extends Person {
     @Override
     public void fight(Person opponent) {
         // generate a random number to figure out the base damage I am about to deliver to this opponent
-        //generating base damagw
+        //generating base damage
         Random randomNumber = new Random();
         int baseDamage = randomNumber.nextInt(101); // this will give me a number between 0 and 100
 

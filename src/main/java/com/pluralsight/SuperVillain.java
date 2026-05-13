@@ -5,13 +5,13 @@ package com.pluralsight;
 import java.util.Random;
 
 // in order to add a child you need to extend the family
-    public class superVillain extends Person {
+    public class SuperVillain extends Person {
 
-    public superVillain(String name, int health, int evilness) {
+    public SuperVillain(String name, int health, int evilness) {
         super(name, health, evilness);
 
     }
-    // made a method to return experiencepoints
+    // made a method to return experience points
 
     public int getEvilnessLevel() {
         return this.experiencePoints;
